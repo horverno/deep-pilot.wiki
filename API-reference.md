@@ -60,7 +60,7 @@ Here are some examples what the JSON string looks like (most of them starts with
 |Name|Type|Description|
 |---|---|---|
 |`Exit`|`bool`| If this is true the Raspberry python script will be stopped.  |
-|`SetDelay`|`float`| `{"SendDelay": 1.2}` means the new frequency is 0.83 Hz |
+|`SetDelay`|`float`| `{"SetDelay": 1.2}` means the new frequency is 0.83 Hz |
 |`SetUdpIpSend`|`string`|  |
 |`SendMotorPosition`|`bool`| Sending / stop sending the motor position. |
 |`SendLapNumber`|`bool`| Sending / stop sending the lap number. |
