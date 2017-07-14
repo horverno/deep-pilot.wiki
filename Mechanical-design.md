@@ -17,6 +17,9 @@ The exact size is in the table below, all numbers are in millimeters (`mm`).
 |Wheel diameter|  555| 81.6|83.2|
 |Race track width| 7000| |1050|
 
+## Image of the original race car vs the Lego model car
+
+![Original race car vs the Lego model car](http://www.sze.hu/~herno/robotics/DeepDriveModelVsOriginal.png)
 
 ## 3D printed Lego housing for the Dynamixel AX12 motors
 
