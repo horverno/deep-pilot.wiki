@@ -28,6 +28,7 @@ Example JSON strings to be send:
 |`LapNumber`|`int`| Actual number of lap.  |
 |`Distance`|`float`| The actual distance the vehicle has taken.  |
 |`DistanceRaceM`|`float`| Only the race distance. |
+|`VehicleSpeedDyna`|`float`| The speed according to dynamixel standards.  |
 |`VehicleSpeedKmph`|`float`| The speed in km/h.  |
 |`VehicleSpeedMps`|`float`| The speed in m/s.  |
 |`PowerMotorW`|`float`| Electric power of the motor.|
@@ -61,14 +62,19 @@ Here are some examples what the JSON string looks like (most of them starts with
 |---|---|---|
 |`Exit`|`bool`| If this is true the Raspberry python script will be stopped.  |
 |`SetDelay`|`float`| `{"SetDelay": 1.2}` means the new frequency is 0.83 Hz |
-|`SetUdpIpSend`|`string`|  |
-|`SendMotorPosition`|`bool`| Sending / stop sending the motor position. |
+|`SetUdpIpSend`|`string`| Set the IP adress where to send the messages. (Default: `192.168.0.10`) |
+|`SetLoadSignalReferenceDrive `|`int`| The drive motor load signal reference. |
+|`SetSpeedSignalReferenceDrive`|`int`| The drive motor speed signal reference according the dynamixel standards. (`0-1023` forward and `1024-2047` backwards)|
+|`SetSpeedSignalReferenceDriveKmph`|`float`| Set the drive motor speed signal reference in km/h. |
+|`SetSpeedSignalReferenceDriveMps`|`float`| Set the drive motor speed signal reference in m/s. |
+|`SetAngleReferenceSteering`|`int`| The steering wheel angle reference. |
+|`SendMotorPositionDrive`|`bool`| Sending / stop sending the motor position. |
+|`SendMotorSpeedDrive`|`bool`| Sending / stop sending the motor speed according the dynamixel standards. |
+|`SendMotorSpeedDriveKmph`|`bool`| Sending / stop sending the motor speed in km/h. |
+|`SendMotorSpeedDriveMps`|`bool`| Sending / stop sending the motor speed in m/s. |
 |`SendLapNumber`|`bool`| Sending / stop sending the lap number. |
 |`SendCamera1`|`bool`| Sending / stop sending camera 1 feed. |
 |`SendCamera2`|`bool`| Sending / stop sending camera 2 feed. |
-|`SetLoadSignalReferenceDrive `|`int`| The drive motor load signal reference. |
-|`SetSpeedSignalReferenceDrive`|`int`| The drive motor speed signal reference. |
-|`SetAngleReferenceSteering`|`int`| The steering wheel angle reference. |
 |`SendAll`|`bool`| Sending / stop sending all values.  |
 |`SendImportant`|`bool`| Sending / stop sending important values.|
 
