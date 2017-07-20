@@ -17,7 +17,7 @@ Example JSON strings to be send:
 ```python
 {"Time": 7.0030522346497}
 {"Time": 614.1327295303345, "LapNumber": 2}
-{"Time": 789.8465895652771, "LapNumber": 2, "MotorPosition": 292}
+{"Time": 789.8465895652771, "LapNumber": 2, "MotorPositionDrive": 292}
 ```
 
 
