@@ -34,6 +34,7 @@ Example JSON strings to be send:
 |`PowerMotorW`|`float`| Electric power of the motor.|
 |`EnergyMotorJ`|`float`| Electric energy of the motor in Joule.|
 |`MotorPositionDrive`|`int`| Actual position of the wheel (drive) motor.|
+|`MotorLoadDrive`|`int`| Actual load of the wheel (drive) motor.|
 |`AccXG`|`float`| The X axes acceleration. |
 |`AccYG`|`float`| The Y axes acceleration. |
 |`AccZG`|`float`| The Z axes acceleration. |
@@ -72,6 +73,7 @@ Here are some examples what the JSON string looks like (most of them starts with
 |`SendMotorSpeedDrive`|`bool`| Sending / stop sending the motor speed according the dynamixel standards. |
 |`SendMotorSpeedDriveKmph`|`bool`| Sending / stop sending the motor speed in km/h. |
 |`SendMotorSpeedDriveMps`|`bool`| Sending / stop sending the motor speed in m/s. |
+|`SendMotorLoadDrive`|`bool`| Sending / stop sending the motor load according the dynamixel standards. |
 |`SendLapNumber`|`bool`| Sending / stop sending the lap number. |
 |`SendCamera1`|`bool`| Sending / stop sending camera 1 feed. |
 |`SendCamera2`|`bool`| Sending / stop sending camera 2 feed. |
