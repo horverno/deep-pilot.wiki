@@ -57,6 +57,7 @@ Here are some examples what the JSON string looks like (most of them starts with
 {"SendImportant": true}
 {"SetSpeedSignalReferenceDrive": 174}
 {"SetAngleReferenceSteering": 512}
+{"SetSpeedSignalReferenceDrive": 176, "SetAngleReferenceSteering": 512}
 ```
 
 |Name|Type|Description|
