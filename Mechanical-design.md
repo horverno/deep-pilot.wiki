@@ -8,16 +8,20 @@ The exact size is in the table below, all numbers are in millimeters (`mm`).
 
 ||Original vehicle|Model vehicle (actual)|Model vehicle (ideal)|
 |---|---|---|---|
-|Overall width | 1200|    | 180|
+|Overall width | 1160|    | 174|
 |Front track   | 1020| 155| 153|
 |Rear track    |  800| 120| 120|
-|Overall length| 2700|    | 405|
+|Overall length| 2666|    | 400|
 |Overall height| 1000|    | 150|
 |Wheelbase     | 1600| 240| 240|
 |Wheel diameter|  555| 81.6|83.2|
 |Race track width| 7000| |1050|
 
-## Image of the original race car vs the Lego model car
+## Dimensions of the original vehicle
+
+![Original race car vs the Lego model car](http://www.sze.hu/~herno/robotics/SzelectricityDimensions.png)
+
+## Original race car vs the Lego model car
 
 ![Original race car vs the Lego model car](http://www.sze.hu/~herno/robotics/DeepDriveModelVsOriginal.png)
 
