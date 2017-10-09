@@ -12,7 +12,7 @@ The exact size is in the table below, all numbers are in millimeters (`mm`).
 |Front track   | 1020| 155| 153|
 |Rear track    |  800| 120| 120|
 |Overall length| 2666|    | 400|
-|Overall height| 1000|    | 150|
+|Overall height|  970|    | 145|
 |Wheelbase     | 1600| 240| 240|
 |Wheel diameter|  555| 81.6|83.2|
 |Race track width| 7000| |1050|
