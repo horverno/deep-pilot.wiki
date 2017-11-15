@@ -38,8 +38,11 @@ Example JSON strings to be send:
 |`AccXG`|`float`| The X axes acceleration. |
 |`AccYG`|`float`| The Y axes acceleration. |
 |`AccZG`|`float`| The Z axes acceleration. |
-
-
+|`BmsBatteryVoltageV`|`float`| The sum of all the cell voltages. |
+|`BmsMaxCellVoltageV`|`float`| The maximum cell voltage. |
+|`BmsMinCellVoltageV`|`float`| The minimum cell voltage. |
+|`BmsMaxCellId`|`float`| The Id of the maximum cell. |
+|`BmsMinCellId`|`float`| The Id of the minimum cell. |
 
 ## UDP based JSON from PC to Raspberry 
 The python code converts the received string from JSON to python dictionary (`readDict`) as follows:
@@ -78,6 +81,11 @@ Here are some examples what the JSON string looks like (most of them starts with
 |`SendLapNumber`|`bool`| Sending / stop sending the lap number. |
 |`SendCamera1`|`bool`| Sending / stop sending camera 1 feed. |
 |`SendCamera2`|`bool`| Sending / stop sending camera 2 feed. |
+|`SendBmsBatteryVoltageV`|`float`| Sending / stop sending the sum of all the cell voltages. |
+|`SendBmsMaxCellVoltageV`|`float`| Sending / stop sending the maximum cell voltage. |
+|`SendBmsMinCellVoltageV`|`float`| Sending / stop sending the minimum cell voltage. |
+|`SendBmsMaxCellId`|`float`| Sending / stop sending the Id of the maximum cell. |
+|`SendBmsMinCellId`|`float`| Sending / stop sending the Id of the minimum cell. |
 |`SendAll`|`bool`| Sending / stop sending all values.  |
 |`SendImportant`|`bool`| Sending / stop sending important values.|
 
